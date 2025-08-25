@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marketplace Login</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(to right, #007bff, #0056b3);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .container {
+        background: #fff;
+        border-radius: 15px;
+        display: flex;
+        width: 800px;
+        max-width: 95%;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      .left-section {
+        background: linear-gradient(to bottom right, #007bff, #0056b3);
+        color: white;
+        padding: 40px;
+        flex: 1;
+        border-top-left-radius: 15px;
+        border-bottom-left-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: relative;
+      }
+
+      .left-section h1 {
+        font-size: 2rem;
+        margin-bottom: 10px;
+      }
+
+      .left-section h3 {
+        margin-top: 0;
+      }
+
+      .left-section p {
+        font-size: 0.9rem;
+        line-height: 1.6;
+      }
+
+      .circles {
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.1);
+      }
+
+      .circle1 {
+        width: 150px;
+        height: 150px;
+        bottom: 20px;
+        left: 20px;
+      }
+
+      .circle2 {
+        width: 100px;
+        height: 100px;
+        bottom: 60px;
+        left: 180px;
+      }
+
+      .right-section {
+        flex: 1;
+        padding: 40px;
+      }
+
+      .right-section h2 {
+        margin-bottom: 20px;
+      }
+
+      .input-group {
+        margin-bottom: 20px;
+      }
+
+      .input-group label {
+        display: block;
+        margin-bottom: 5px;
+      }
+
+      .input-group input {
+        width: 100%;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+      }
+
+      .options {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.9rem;
+      }
+
+      .btn {
+        width: 100%;
+        padding: 10px;
+        background: #0056b3;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 10px;
+      }
+
+      .btn-secondary {
+        background: white;
+        color: black;
+        border: 1px solid #ccc;
+      }
+
+      .signup {
+        text-align: center;
+        font-size: 0.9rem;
+        margin-top: 15px;
+      }
+
+      .signup a {
+        color: #007bff;
+        text-decoration: none;
+      }
+
+      .divider {
+        text-align: center;
+        margin: 15px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left-section">
+        <h1>WELCOME TO SHOPHUB</h1>
+        <h3>Your Online Marketplace</h3>
+        <p>
+          Find great deals, shop your favorite products, and explore new offers
+          from trusted sellers all in one place.
+        </p>
+        <div class="circles circle1"></div>
+        <div class="circles circle2"></div>
+      </div>
+      <div class="right-section">
+        <h2>Login to Your Account</h2>
+        <div class="input-group">
+          <label for="username">Email or Username</label>
+          <input
+            type="text"
+            id="username"
+            placeholder="Enter your email or username"
+          />
+        </div>
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            placeholder="Enter your password"
+          />
+        </div>
+        <div class="options">
+          <label><input type="checkbox" /> Remember me</label>
+          <a href="#">Forgot Password?</a>
+        </div>
+        <button class="btn">Login</button>
+        <div class="divider">or</div>
+        <button class="btn btn-secondary">Login with Google</button>
+        <div class="signup">
+          New to ShopHub? <a href="#">Create an account</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

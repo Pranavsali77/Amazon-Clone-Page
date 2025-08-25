@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    
+        *{
+            margin: 0;
+            font-family: Arial;
+            box-sizing: border-box;
+        }
+
+        .navbar{
+            height: 60px;
+            background-color: #131921;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        .nav-logo{
+            height: 50px;
+            width: 100px;
+        }
+
+        .logo{
+            background-image: url(logo.png);
+            height: 50px;
+            background-size: cover;
+            width: 100%;
+            margin-left: -150px;
+        }
+
+        .border{
+            border: 1.5px solid transparent;
+        }
+
+        .border:hover{
+            border: 1.5px solid white;
+        }
+
+        .icon{
+            display: flex;
+            align-items: center;
+        }
+        .a{
+            color: #7E8084;
+            font-size: 0.85rem;
+            margin-left: 15px;
+        }
+
+        .add{
+            font-size: 1rem;
+            margin-left: 3px;
+        }
+
+        .searchbar{
+            display: flex;
+            justify-content: space-evenly;
+            background-color: #F3A847;
+            width: 600px;
+            height: 40px;
+            border-radius: 4px;
+        }
+
+        .searchbar:hover{
+            border: 2px solid #F3A847;
+        }
+
+        .se{
+            background-color: #f3f3f3;
+            width: 50px;
+            text-align: center;
+            border-top-left-radius:4px;
+            border-bottom-left-radius: 4px;
+            border: none;
+        }
+
+        .Search{
+            width: 500px;
+            font-size: 1rem;
+            border: none;
+        }
+
+        .s-icon{
+            width: 45px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2rem;
+            border-top-right-radius:4px;
+            border-bottom-right-radius: 4px;
+        }
+
+        span{
+            font-size: 0.7rem;
+        }
+
+        .sec{
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .cart i{
+            font-size: 30px;
+        }
+        .cart{
+            font-size:0.85rem;
+            font-weight: 700;
+        }
+        
+        .menu{
+            /* border: 4px solid orange; */
+            height: 50px;
+            background-color: #232F3E;
+            color: white;
+        }
+        .menu ul{
+            /* border: 4px solid blue; */
+           margin-top: -15px;   
+           margin-left:60%;
+            list-style: none;
+            display: flex; 
+            justify-content:flex-end;
+        }
+        .menu ul li{
+           /* border: 4px solid red; */
+        }
+        .menu ul li a{
+            display: block;
+            text-align: center;
+            padding: 5px,0px;
+            width: 160px;
+            font-size:0.85rem;
+            color: whitesmoke;
+            text-decoration: none;
+        }
+        .menu ul li a:hover{
+            background-color: rgba(42, 4, 4, 0.184);
+            color:orange;
+        }
+        .menu ul li ul{
+            display:none;
+        
+        }
+        .menu ul li:hover ul{
+            display: block;
+            position: absolute;
+            /* border: 2px solid pink; */      
+            /* color: white; */
+            background-color: rgba(42, 4, 4, 0.184) ;
+            /* margin-top: 30px; */
+        }
+
+        .shopping{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            background-color: #e2e7e6;
+        }
+
+        .box{
+            /* border: 3px solid blue; */
+            height: 630px;
+            width: 22%;
+            background-color: white;
+            padding: 20px 0px 15px;
+            margin-top: 10px;
+        }
+
+        .box-img{
+            height: 350px;
+            background-size: cover;
+           
+            margin-bottom: 20px;
+        }
+
+        .box-info h1{
+            margin-top: 15px;
+        }
+
+        .box-info{
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+
+
+</style>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+                </div>
+    
+                <div class="nav-add border">
+                    <p class="a">Deliver to</p>   
+                <div class="icon">
+                    <i class="fa-sharp fa-solid fa-location-dot"></i>
+                    <p class="add">India</p>
+                </div>
+            </div>
+    
+                <div class="searchbar border">
+                    <select class="se">
+                        <option>All</option>
+                    </select>
+                    <input placeholder="Search Amazon" class="Search">
+                    <div class="s-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                </div>
+    
+                <div class="signin border">
+                    <p><span>Hello,sign in</span></p>
+                    <p class="sec">Account & Lists</p>
+                  </div>  
+    
+                  <div class="return border">
+                    <p><span>Return</span></p>
+                    <p class="sec">& Order</p>
+                  </div>  
+    
+                  <div class="cart border">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                   Cart
+                  </div>
+        </div>
+                <div class="menu">
+                    <div class="all">
+                        <i class="fa-solid fa-bars"></i> All</div>
+                        <ul>
+                            <li><a href="clone_page.html">Home <i class="fa-solid fa-house" style="color:#fafafa;"></i></a></li>
+                            <li><a href="#">Product <i class="fa-solid fa-sort-down" style="color: #ffffff;"></i></a>
+                                <ul>
+                                    <li>Car</li>
+                                    <li>Mobile</li>
+                                    <li>Laptop</li>
+                                    <li>watch</li>  
+                                </ul>
+                            </li>
+                                <li><a href="service.html">Services <i class="fa-brands fa-usps" style="color: #ffffff;"></i></a></li>
+                                <li><a href="#">AboutUs <i class="fa-solid fa-address-card" style="color: #ffffff;"></i></a></li>
+                                <li><a href="#">ContactUs <i class="fa-solid fa-phone" style="color: #ffffff;"></i></a></li>
+                        </ul>      
+                 </div>      
+                 <div class="shopping"> 
+                    <a href="f1.html"  style="text-decoration: none; color: #131921;">
+                   <div class="box1 box">
+                    <div class="box-img" style="background-image:url('f1.png');"></div>
+                    <div class="box-info">
+                        <h2>Furniture Cafe Set top Box Stand WiFi Router Holder Wooden Wall Shelves Setup Box Stand for Home Wall Mount Stylish WiFi Router Holder TV</h2>
+                        <h1>299 Rs</h1></a>
+                </div>
+                   </div>
+                   <a href="f2.html"  style="text-decoration: none; color: #131921;">
+                   <div class="box2 box">
+                    <div class="box-img" style="background-image:url('f2.png');"></div>
+                   <div class="box-info">
+                    <h2>iCare Gifts Home Engineered Wood Furniture for Living Room Accent Sofa Side Table Nightstand</h2>
+                <h1>280 Rs</h1></a>
+                </div>
+            </div>
+                    <a href="f3.html"  style="text-decoration: none; color: #131921;">
+                   <div class="box3 box">
+                    <div class="box-img" style="background-image:url('f3.png');"></div>
+                    <div class="box-info">
+                        <h2>Home furniture Sheesham Wood 5 Tier Corner Wall Shelf for Living Room | Wooden Corner Shelves | Teak Brown Finish</h2>
+                    <h1>1850 Rs</h1></a>
+                    </div>
+                   </div>
+                   <a href="f4.html"  style="text-decoration: none; color: #131921;">
+                   <div class="box4 box">
+                    <div class="box-img" style="background-image:url('f4.png');"></div>
+                    <div class="box-info">
+                        <h2>vudy Wooden Beautiful Handmade Stool for Sitting at Living Room, Office, Balcony Decor,Home Furniture can be Used as Side Table Antique</h2>
+                    <h1>1804 Rs</h1></a>
+                    </div>
+                   </div>
+                   <a href="f5.html"  style="text-decoration: none; color: #131921;">
+                   <div class="box5 box">
+                    <div class="box-img" style="background-image:url('f5.png');"></div>
+                    <div class="box-info">
+                        <h2>UHUD CRAFTS Beautiful Antique Wooden Fold-able Side Table/End Table/Plant Stand/Stool Living Room Kids Play Furniture Table Round Shape</h2>
+                    <h1>405 Rs</h1></a>
+                    </div>
+                   </div>
+                   <a href="f6.html"  style="text-decoration: none; color: #131921;">
+                   <div class="box6 box">
+                    <div class="box-img" style="background-image:url('f6.png');"></div>
+                   <div class="box-info">
+                    <h2>Furniture Cafe U Shaped Wall Shelf for Living Room Stylish Wooden Floating for Home Décor Storage Racks Organizer and Book Shelves for</h2>
+                <h1>499 Rs</h1></a>
+                </div>
+            </div>
+                    <a href="f7.html" style="text-decoration: none; color: #131921;" >
+                       
+                   <div class="box7 box">
+                    <div class="box-img" style="background-image:url('f7.png');"></div>
+                    <div class="box-info">
+                        <h2>FELTHOUSE home decor items, Elevate Your Space with Stylish Wall Shelves - Perfect Shelf for Bedroom and Living Room Decor | Premium
+                         </h2>
+                    <h1> 899 Rs</h1></a>
+                    </div>
+                   </div>
+                   <a href="f8.html" style="text-decoration: none; color: #131921;">
+                   <div class="box8 box">
+                    <div class="box-img" style="background-image:url('f8.png');"></div>
+                    <div class="box-info">
+                        <h2>Webelkart Wooden Matte Finish Designer Home Side Wall Shelf, Key Holder with 7 Keys Hooks (Brown)</h2>
+                    <h1>399 Rs</h1></a>
+                    </div>
+                   </div>
+                </div>
+    
+                </header> 
+              
+              
+</body>
+</html>

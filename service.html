@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            font-family: Arial;
+            box-sizing: border-box;
+        }
+
+        .navbar{
+            height: 60px;
+            background-color: #131921;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        .nav-logo{
+            height: 50px;
+            width: 100px;
+        }
+
+        .logo{
+            background-image: url(logo.png);
+            height: 50px;
+            background-size: cover;
+            width: 100%;
+            margin-left: -150px;
+        }
+
+        .border{
+            border: 1.5px solid transparent;
+        }
+
+        .border:hover{
+            border: 1.5px solid white;
+        }
+
+        .icon{
+            display: flex;
+            align-items: center;
+        }
+        .a{
+            color: #7E8084;
+            font-size: 0.85rem;
+            margin-left: 15px;
+        }
+
+        .add{
+            font-size: 1rem;
+            margin-left: 3px;
+        }
+
+        .searchbar{
+            display: flex;
+            justify-content: space-evenly;
+            background-color: #F3A847;
+            width: 600px;
+            height: 40px;
+            border-radius: 4px;
+        }
+
+        .searchbar:hover{
+            border: 2px solid #F3A847;
+        }
+
+        .se{
+            background-color: #f3f3f3;
+            width: 50px;
+            text-align: center;
+            border-top-left-radius:4px;
+            border-bottom-left-radius: 4px;
+            border: none;
+        }
+
+        .Search{
+            width: 500px;
+            font-size: 1rem;
+            border: none;
+        }
+
+        .s-icon{
+            width: 45px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2rem;
+            border-top-right-radius:4px;
+            border-bottom-right-radius: 4px;
+        }
+
+        span{
+            font-size: 0.7rem;
+        }
+
+        .sec{
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .cart i{
+            font-size: 30px;
+        }
+        .cart{
+            font-size:0.85rem;
+            font-weight: 700;
+        }
+        
+        .menu{
+            /* border: 4px solid orange; */
+            height: 50px;
+            background-color: #232F3E;
+            color: white;
+        }
+        .menu ul{
+            /* border: 4px solid blue; */
+           margin-top: -15px;   
+           margin-left:60%;
+            list-style: none;
+            display: flex; 
+            justify-content:flex-end;
+        }
+        .menu ul li{
+           /* border: 4px solid red; */
+        }
+        .menu ul li a{
+            display: block;
+            text-align: center;
+            padding: 5px,0px;
+            width: 160px;
+            font-size:0.85rem;
+            color: whitesmoke;
+            text-decoration: none;
+        }
+        .menu ul li a:hover{
+            background-color: rgba(42, 4, 4, 0.184);
+            color:orange;
+        }
+        .menu ul li ul{
+            display:none;
+        
+        }
+        .menu ul li:hover ul{
+            display: block;
+            position: absolute;
+            /* border: 2px solid pink; */      
+            /* color: white; */
+            background-color: rgba(42, 4, 4, 0.184) ;
+            /* margin-top: 30px; */
+        }
+        .box{
+            /* border: 2px solid red; */
+            background-color: #F2F2F2;
+        }
+        .boox{
+            /* border: 2px solid blue; */
+            margin-left: 50px;
+            margin-right: 50px;
+            background-color: white;
+        }
+
+        .color{
+            /* border: 2px solid blue; */
+            height: 100%;
+            width: 95%;
+            margin-left: 30px;
+            margin-right: 30px;
+            padding-left: 15px;
+            padding-right: 15px;
+            margin-top: 15px; 
+            font-size: 1.5rem;
+        }
+        .box1{
+            border: 2px solid #F2F2F2;
+            background-color: #F2F2F2;
+            height: 100%;
+            margin-left: 60px;
+            margin-right: 60px;
+        }
+        .link{
+            display: flex;
+            justify-content: center;
+            margin-top: 15px;
+            margin-bottom:15px;
+        }
+       .info{
+        margin-left:30px;
+            margin-right: 30px;
+            padding-left: 15px;
+            padding-right: 15px;
+            margin-top: 15px; 
+            font-size: 1.5rem;
+       }
+       footer{
+            margin-top: 15px;
+        }
+
+        .foot-p1{
+            background-color: #37475a;
+            color: white;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+        }
+
+        .foot-p2{
+           height: 300px;
+            background-color: #232F3E;
+            color: white;
+            display:flex;
+            justify-content: space-evenly;
+        }    
+
+        ul{
+            margin-top: 25px;
+        }
+
+        ul a{
+            display: block;
+            font-size: 0.85rem;
+            margin-top: 10px;
+            color: #dddddd;
+        }
+
+        .foot-p3{
+            background-color:  #232F3E;
+           height: 70px;
+            color: white;
+            border-top: 0.5px solid white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo{
+            background-image: url(logo.png);
+            height: 50px;
+            background-size: cover;
+            width: 100px;
+        }
+
+        .foot-p4{
+            background-color: #131921;
+            color: white;
+            font-size: 0.7rem;
+            text-align: center;
+            height: 80px;
+        }
+
+        .page{
+             padding-top: 25px;
+        }
+
+        .copyright{
+            padding-top: 5px;
+        }
+</style>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+                </div>
+    
+                <div class="nav-add border">
+                    <p class="a">Deliver to</p>   
+                <div class="icon">
+                    <i class="fa-sharp fa-solid fa-location-dot"></i>
+                    <p class="add">India</p>
+                </div>
+            </div>
+    
+                <div class="searchbar border">
+                    <select class="se">
+                        <option>All</option>
+                    </select>
+                    <input placeholder="Search Amazon" class="Search">
+                    <div class="s-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                </div>
+    
+                <div class="signin border">
+                    <p><span>Hello,sign in</span></p>
+                    <p class="sec">Account & Lists</p>
+                  </div>  
+    
+                  <div class="return border">
+                    <p><span>Return</span></p>
+                    <p class="sec">& Order</p>
+                  </div>  
+    
+                  <div class="cart border">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                   Cart
+                  </div>
+        </div>
+                <div class="menu">
+                    <div class="all">
+                        <i class="fa-solid fa-bars"></i> All</div>
+                        <ul>
+                            <li><a href="clone_page.html">Home <i class="fa-solid fa-house" style="color: #fafafa;"></i></a></li>
+                            <li><a href="#">Product <i class="fa-solid fa-sort-down" style="color: #ffffff;"></i></a>
+                                <ul>
+                                    <li>Car</li>
+                                    <li>Mobile</li>
+                                    <li>Laptop</li>
+                                    <li>watch</li>  
+                                </ul>
+                            </li>
+                                <li><a href="service.html">Services <i class="fa-brands fa-usps" style="color: #ffffff;"></i></a></li>
+                                <li><a href="about.html">AboutUs <i class="fa-solid fa-address-card" style="color: #ffffff;"></i></a></li>
+                                <li><a href="contact.html">ContactUs <i class="fa-solid fa-phone" style="color: #ffffff;"></i></a></li>
+                        </ul>      
+                 </div>      
+                </header>
+                <div class="box">
+                    <div class="boox">
+                <center> 
+                    <h1 style="margin-top: 20px; font-size: 2.6rem;"> Amazon Services</h1>
+                </center>
+                <div class="color">
+                    <div class="p" style="margin-top: 10px;">
+                        <p><h3>What is AWS?</h3><br>
+                            AWS (Amazon Web Services) is a comprehensive, evolving cloud computing platform provided by Amazon that includes a mixture of infrastructure-as-a-service 
+                            (IaaS), platform-as-a-service (PaaS) and packaged-software-as-a-service (SaaS) offerings. AWS services can offer an organization tools such as compute power,
+                             database storage and content delivery services.<br><br> 
+                            
+                            Amazon.com Web Services launched its first web services in 2002 from the internal infrastructure that Amazon.com built to handle its online retail operations. 
+                            In 2006, it began offering its defining IaaS services. AWS was one of the first companies to introduce a pay-as-you-go cloud computing model that scales to 
+                            provide users with compute, storage or throughput as needed.<br><br>
+                            
+                            AWS offers many different tools and solutions for enterprises and software developers that can be used in data centers in up to 190 countries. Groups such as 
+                            government agencies, education institutions, non-profits and private organizations can use AWS services.  <br><br>
+                            
+                            <h3>How AWS works</h3>
+                            AWS is separated into different services; each can be configured in different ways based on the user's needs. Users can see configuration options and
+                             individual server maps for an AWS service.
+                            
+                            THIS ARTICLE IS PART OF <br><br>
+                        
+                            More than 200 services comprise the AWS portfolio, including those for compute, databases, infrastructure management, application development and 
+                            security. These services, by category, include the following:
+                        </p>
+                        <ul>
+                           
+                                <li>compute</li><br>
+                                <li>storage</li><br>
+                                <li>databases</li><br>
+                                <li>data management</li><br>
+                                <li>migration</li><br>
+                                <li>hybrid cloud</li><br>
+                                <li>networking</li><br>
+                                <li>development tools</li><br>
+                                <li>management</li><br>
+                                <li>monitoring</li><br>
+                                <li>security</li><br>
+                                <li>governance</li><br>
+                                <li>big data management</li><br>
+                                <li>analytics</li><br>
+                                <li>artificial intelligence (AI)</li><br>
+                                <li>mobile development</li><br>
+                                <li>messages and notificatio</li><br>
+                        </ul>
+                    </div>
+                    <div class="box1">
+                        <div class="link"><iframe width="70%" height="600" src="https://www.youtube.com/embed/a9__D53WsUs" title="YouTube video player" frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                        </div>
+                </div>        
+                <div class="info"><br>
+                    <h3>Availability</h3>
+                    <p>
+                        AWS provides services from dozens of data centers spread across 87 availability zones (AZs) in regions across the world. An AZ is a location
+                         that contains multiple physical data centers. A region is a collection of AZs in geographic proximity connected by low-latency network links.<br><br> 
+                        A business will choose one or multiple AZs for a variety of reasons, such as compliance, proximity to end customers and availability optimization.
+                         For example, an AWS customer can spin up virtual machines (VMs) and replicate data in different AZs to achieve a highly reliable cloud infrastructure
+                          that is resistant to failures of individual servers or an entire data center.<br><br>
+                          Amazon Elastic Compute Cloud (EC2) is a service that provides virtual servers – called EC2 instances -- for compute capacity. The EC2 service offers 
+                          dozens of instance types with varying capacities and sizes. These are tailored to specific workload types and applications, such as memory-intensive 
+                          and accelerated-computing jobs. AWS also provides Auto Scaling, a tool to dynamically scale capacity to maintain instance health and performance. <br><br>
+                          <h3>Storage</h3>
+                          Amazon Simple Storage Service (S3) provides scalable object storage for data backup, collection and analytics. An IT professional stores data and files as 
+                          S3 objects -- which can range up to five gigabytes – inside S3 buckets to keep them organized. A business can save money with S3 through its Infrequent Access
+                           storage class or by using Amazon Glacier for long-term cold storage. <br><br>
+                           Amazon Elastic Block Store provides block-level storage volumes for persistent data storage when using EC2 instances. Amazon Elastic File System offers 
+                           managed cloud-based file storage. <BR></BR>
+
+                        A business can also migrate data to the cloud via storage transport devices, such as AWS Snowball, Snowball Edge and Snowmobile, or use AWS Storage Gateway
+                         to let on-premises apps access cloud data. <br><br>
+                         <h3>Databases and data management</h3>
+                        The Amazon Relational Database Service includes options for Oracle, MariaDB, MySQL, PostgreSQL, SQL Server and a proprietary high-performance database 
+                        called Amazon Aurora. It provides a relational database management system for AWS users. AWS also offers managed NoSQL databases through Amazon DynamoDB. <br><br>
+
+                        An AWS customer can use Amazon ElastiCache and DynamoDB Accelerator as in-memory and real-time data caches for applications. Amazon Redshift offers a 
+                        data warehouse, which makes it easier for data analysts to perform business intelligence tasks. <br><br>
+
+                       <h3>Migration and hybrid cloud</h3> 
+                        AWS includes various tools and services designed to help users migrate applications, databases, servers and data onto its public cloud. The AWS Migration Hub
+                         provides a location 
+                        to monitor and manage migrations from on premises to the cloud. Once in the cloud, EC2 Simple Systems Manager helps an IT team configure on-premises servers
+                         and AWS instances. <br><br>
+
+                        Amazon also has partnerships with several technology vendors that ease hybrid cloud deployments. VMware Cloud on AWS brings software-defined data center 
+                        technology from VMware to the AWS cloud. Red Hat Enterprise Linux for Amazon EC2 is the product of another partnership, extending Red Hat's operating system
+                         to the AWS cloud. <br><br>
+
+                        Once applications, databases, servers and data are migrated to the cloud or a hybrid environment, tools like AWS Outposts deliver AWS services and 
+                        infrastructure across multiple environments. <br><br>
+
+                       <h3>Networking</h3> 
+                        An Amazon Virtual Private Cloud (Amazon VPC) gives an administrator control over a virtual network to use an isolated section of the AWS cloud. AWS 
+                        automatically provisions new resources within a VPC for extra protection. <br><br>
+
+                        Admins can balance network traffic with the Elastic Load Balancing service, which includes the Application Load Balancer and Network Load Balancer.
+                         AWS also provides a domain name system called Amazon Route 53 that routes end users to applications. <br><br>
+
+                        An IT professional can establish a dedicated connection from an on-premises data center to the AWS cloud via AWS Direct Connect. <br><br>
+
+                       <h3> Developer tools</h3>
+                        A developer can take advantage of AWS command-line tools and software development kits (SDKs) like AWS CloudShell to deploy and manage applications and services: <br><br>
+
+                        1.AWS Command Line Interface, which is Amazon's proprietary code interface; <br><br>
+                        2.AWS Tools for PowerShell, which developers use to manage cloud services from Mac, Windows and Linux environments. <br><br>
+                        3.  AWS Serverless Application Model, which developers use to simulate an AWS environment to test functions of AWS Lambda, a compute service that lets developers
+                         run code from over 200 AWS services and SaaS applications. <br><br>
+
+                         AWS SDKs are available for a variety of platforms and programming languages, including Android, C++, iOS, Java, Node.js, PHP, Python and Ruby. <br><br>
+
+
+                        Amazon API Gateway lets a development team create, manage and monitor custom application programming interfaces (APIs) that let applications access data or functionality from back-end services. API Gateway manages thousands of concurrent API calls at once. <br><br>
+
+                        AWS also provides Amazon Elastic Transcoder, a packaged media transcoding service, and AWS Step Functions, a service that visualizes workflows for microservices-based applications. <br><br>
+
+                         A development team can also create continuous integration and continuous delivery pipelines with the following services: <br><br>
+                         AWS CodeBuild to automate the writing and compiling code; <br><br>
+                        AWS CodeDeploy, which can be used with AWS Lambda, to automatically deploy code in EC2 instances; <br><br>
+                        AWS CodeStar, a cloud-based service for managing various AWS projects; <br><br>
+                        AWS Cloud9 to write, run and debug code in the cloud. <br><br>
+                        A developer can store code in Git repositories with AWS CodeCommit and evaluate the performance of microservices-based applications with AWS X-Ray. <br><br>
+
+                        AWS also offers machine learning (ML) services for developers: <br><br>
+
+                        AWS CodeWhisperer, which provides code recommendations to developers based on prior code they've used; <br><br>
+                        AWS CodeArtifact, a development paradigm for building ML models; and <br><br>
+                        Amazon SageMaker, a fully managed service that helps developers and data scientists build and deploy ML models. <br><br>
+
+                        <h3>Artificial intelligence</h3>
+                        1.AWS offers a range of AI model development and delivery platforms, as well as packaged AI-based applications. The Amazon AI suite of tools includes the following: <br><br>
+
+                        2.Amazon Lex for voice and text chatbot technology; <br><br>
+                        3.Amazon Polly for text-to-speech translation; <br><br>
+                        4.Amazon Rekognition for image and facial analysis; <br><br>
+                        5.Amazon Textract to extract important text and data from documents; <br><br>
+                        6.Amazon Kendra to enhance website and application searches; <br><br>
+                        7.Amazon Forecast for end-to-end business prediction models; <br><br>
+                        8.Amazon CodeGuru to automate code reviews and detect costly, inefficient code; and <br><br>
+                        9.Amazon Lookout for Equipment for predictive maintenance. <br><br>
+                    </p>
+             </div>
+            </div>
+             <footer>
+                <div class="foot-p1">
+                    Back to TOP
+                </div>
+
+                <div class="foot-p2">
+                    <ul>
+                        <p>Get to Know US</p>
+                        <a>About Us</a>
+                        <a>Careers</a>
+                        <a>Press Releases</a>
+                        <a>Amazon Science</a>
+                    </ul>
+
+                    <ul>
+                        <p>Connect with Us</p>
+                        <a>Facebook</a>
+                        <a>Twitter</a>
+                        <a>Instagram</a>
+                    </ul>
+
+                    <ul>
+                        <p>Make Money with Us</p>
+                        <a>Sell on Amazon</a>
+                        <a>Sell under Amazon Accelerator</a>
+                        <a>Protect and Build Your Brand</a>
+                        <a>Amazon Global Selling</a>
+                        <a>Become an Affiliate</a>
+                        <a>Fulfilment by Amazon</a>
+                        <a>Advertise Your Products</a>
+                    </ul>
+
+                    <ul>
+                        <p>Let Us Help You</p>
+                        <a>COVID-19 and Amazon</a>
+                        <a>Your Account</a>
+                        <a>Return Center</a>
+                        <a>Help</a>
+                    </ul>
+                </div>
+
+                <div class="foot-p3">
+                    <div class="logo"></div>
+                </div>
+
+                <div class="foot-p4">
+                    <div class="page">
+                        <a>Conditions of Use & Sale</a>
+                        <a>Privacy Notice</a>
+                        <a>Interest and based ads</a>
+
+                    </div>
+                    <div class="copyright">
+                        © 1996-2023, Amazon.com, Inc. or its affiliates
+                    </div>
+                </div>
+            </div>
+            </footer>
+</body>
+</html>
